@@ -1,18 +1,14 @@
-<img src="./assets/profile-card.svg" width="960" alt="Harris Oldroyd — profile card: ASCII chip, About, Stack (Python, TypeScript, PyTorch, llama.cpp), github.com/cpu23, youtube.com/@HarrisOldroyd">
+<img src="./assets/profile-card.svg" width="960" alt="Harris Oldroyd — profile card: ASCII chip, About, Stack (Python, TypeScript, PyTorch, llama.cpp), github.com/harrisoldroyd, youtube.com/@HarrisOldroyd">
 
 <p align="center">
+  <a href="https://harrisoldroyd.com">Website</a> ·
   <a href="https://www.youtube.com/@HarrisOldroyd">YouTube</a> ·
-  <a href="https://harrisoldroyd.com">Website</a>
+  <a href="https://huggingface.co/harrisoldroyd">Hugging Face</a> ·
+  <a href="https://linkedin.com/in/harrisoldroyd">LinkedIn</a>
 </p>
 
-I explore how AI works, build things with it, and explain what I learn.
+I build local AI systems from the hardware up, train small Transformers, and publish empirical measurements on open-weights inference — focused on **quantization, inference performance, and understanding systems from first principles**.
 
-My focus is on **LLMs, local inference, and the software and hardware behind them**. I like understanding systems from first principles, testing ideas against real measurements, and making the results useful to other people.
+**Rig:** AMD Threadripper Pro · 4× hardware-modded NVIDIA CMP 170HX (256 GB HBM2e, ~6.0 TB/s aggregate bandwidth, memory overclocked) · Debian Server
 
-## What I work on
-
-- **AI research & experiments** — exploring model behaviour, quantization, inference performance, and the tradeoffs behind running models locally.
-- **Open-source software** — building tools for experimenting with AI and understanding the systems underneath it.
-- **Technical writing & explainers** — turning complex ideas into clear explanations, interactive demos, and reproducible benchmarks.
-
-If you're working on local AI, inference, or tools that help people understand these systems, I'd love to hear what you're building.
+If you're working on local AI, inference, or tools for understanding these systems, I'd love to hear what you're building.
