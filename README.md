@@ -1,4 +1,4 @@
-<img src="./assets/profile-card.svg" width="960" alt="Harris Oldroyd — profile card: ASCII chip, About, Stack (Python, TypeScript, PyTorch, llama.cpp), github.com/harrisoldroyd, youtube.com/@HarrisOldroyd">
+<img src="./assets/profile-card-v2.svg" width="960" alt="Harris Oldroyd — profile card: ASCII chip, About, Stack (Python, TypeScript, PyTorch, llama.cpp), github.com/harrisoldroyd, youtube.com/@HarrisOldroyd">
 
 <p align="center">
   <a href="https://harrisoldroyd.com">Website</a> ·
